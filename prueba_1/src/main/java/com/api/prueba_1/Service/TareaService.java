@@ -1,7 +1,7 @@
-package Service;
+package com.api.prueba_1.Service;
 
-import Model.Tarea;
-import Repository.TareaRepository;
+import com.api.prueba_1.Model.Tarea;
+import com.api.prueba_1.Repository.TareaRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

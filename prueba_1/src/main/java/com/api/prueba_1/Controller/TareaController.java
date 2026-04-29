@@ -1,7 +1,7 @@
-package Controller;
+package com.api.prueba_1.Controller;
 
-import Model.Tarea;
-import Service.TareaService;
+import com.api.prueba_1.Model.Tarea;
+import com.api.prueba_1.Service.TareaService;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;

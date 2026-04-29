@@ -1,7 +1,7 @@
-package Repository;
+package com.api.prueba_1.Repository;
 
 
-import Model.Tarea;
+import com.api.prueba_1.Model.Tarea;
 import org.springframework.stereotype.Repository;
 
 import java.util.*;
